@@ -54,7 +54,6 @@ data class ValidationResult(
  * in the app bundle, parsing it and returning the configuration set specific to a given namespace.
  */
 interface SudoConfigManager {
-
     /**
      * Returns the configuration set under the specified namespace.
      * @param namespace Configuration namespace.
@@ -77,8 +76,11 @@ interface SudoConfigManager {
 /**
  * Default `SudoConfigManager` implementation
  */
-class DefaultSudoConfigManager(context: Context, private val logger: Logger? = null, s3Client: S3Client? = null) : SudoConfigManager {
-
+class DefaultSudoConfigManager(
+    context: Context,
+    private val logger: Logger? = null,
+    s3Client: S3Client? = null,
+) : SudoConfigManager {
     companion object {
         private const val CONFIG_NAMESPACE_IDENTITY_SERVICE = "identityService"
 
@@ -92,7 +94,7 @@ class DefaultSudoConfigManager(context: Context, private val logger: Logger? = n
      * for the source code.  We can change the value of this property which will generate a different checksum for publishing
      * and allow us to retry.  The value of `version` doesn't need to be kept up-to-date with the version of the code.
      */
-    val version: String = "8.0.1"
+    val version: String = "9.0.0"
 
     private val config: JSONObject
     private val s3Client: S3Client?
@@ -117,15 +119,14 @@ class DefaultSudoConfigManager(context: Context, private val logger: Logger? = n
         }
     }
 
-    override fun getConfigSet(namespace: String): JSONObject? {
-        return try {
+    override fun getConfigSet(namespace: String): JSONObject? =
+        try {
             val configSet = config.get(namespace) as JSONObject?
             configSet
         } catch (e: Exception) {
             logger?.info("Namespace: '$namespace' does not exist")
             null
         }
-    }
 
     override suspend fun validateConfig(): ValidationResult {
         this.logger?.info("Validating client configuration against backend.")
@@ -149,13 +150,14 @@ class DefaultSudoConfigManager(context: Context, private val logger: Logger? = n
                     if (serviceInfo != null && serviceConfig != null) {
                         val currentVersion = serviceConfig.opt("version") as Int? ?: 1
                         val deprecationGrace = serviceInfo.optLong("deprecationGrace", -1L)
-                        val compatibilityInfo = ServiceCompatibilityInfo(
-                            serviceName,
-                            currentVersion,
-                            serviceInfo.opt("minVersion") as Int?,
-                            serviceInfo.opt("deprecated") as Int?,
-                            if (deprecationGrace != -1L) Date(deprecationGrace) else null,
-                        )
+                        val compatibilityInfo =
+                            ServiceCompatibilityInfo(
+                                serviceName,
+                                currentVersion,
+                                serviceInfo.opt("minVersion") as Int?,
+                                serviceInfo.opt("deprecated") as Int?,
+                                if (deprecationGrace != -1L) Date(deprecationGrace) else null,
+                            )
 
                         // If the service config in `sudoplatformconfig.json` is less than the
                         // minimum supported version then the client is incompatible.

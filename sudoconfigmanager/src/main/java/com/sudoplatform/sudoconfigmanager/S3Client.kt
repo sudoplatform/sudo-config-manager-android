@@ -18,7 +18,6 @@ import com.sudoplatform.sudologging.Logger
  * AWS S3 SDK.
  */
 interface S3Client {
-
     /**
      * AWS region hosting the S3 bucket.
      */
@@ -56,7 +55,6 @@ class DefaultS3Client(
     override val bucket: String,
     private val logger: Logger?,
 ) : S3Client {
-
     private val amazonS3Client: AmazonS3Client = AmazonS3Client(AnonymousAWSCredentials(), Region.getRegion(region))
 
     override suspend fun getObject(key: String): ByteArray {

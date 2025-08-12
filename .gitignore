@@ -61,3 +61,6 @@ kits.gradle
 *.keystore
 
 config/
+
+# MCP project configuration (machine-specific)
+.mcp-project.json

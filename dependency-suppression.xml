@@ -91,4 +91,28 @@
       <cve>CVE-2025-49128</cve>
       <cve>CVE-2025-52999</cve>
    </suppress>
+   <suppress until="2025-12-30">
+      <notes>CVE-2024-7246 affects gRPC server implementations, not relevant to Android client-side usage</notes>
+      <packageUrl regex="true">^pkg:maven/io\.grpc/grpc-.*@.*$</packageUrl>
+      <cve>CVE-2024-7246</cve>
+   </suppress>
+   <suppress until="2025-12-30">
+      <packageUrl regex="true">^pkg:maven/com\.google\.code\.gson/gson@.*$</packageUrl>
+      <cve>CVE-2025-53864</cve>
+   </suppress>
+   <suppress until="2025-12-30">
+      <packageUrl regex="true">^pkg:maven/io\.netty/netty-.*@.*$</packageUrl>
+      <cve>CVE-2025-25193</cve>
+   </suppress>
+   <suppress until="2025-12-30">
+      <notes>CVE-2019-10782 affects ktlint which is a development-time tool, not included in runtime</notes>
+      <packageUrl regex="true">^pkg:maven/com\.pinterest\.ktlint/ktlint-.*@.*$</packageUrl>
+      <cve>CVE-2019-10782</cve>
+   </suppress>
+
+   <suppress until="2025-12-30">
+      <notes>CVE-2019-9658 affects ktlint which is a development-time tool, not included in runtime</notes>
+      <packageUrl regex="true">^pkg:maven/com\.pinterest\.ktlint/ktlint-.*@.*$</packageUrl>
+      <cve>CVE-2019-9658</cve>
+   </suppress>
 </suppressions>

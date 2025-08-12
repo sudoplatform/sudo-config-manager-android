@@ -1,0 +1,61 @@
+{
+  "name": "sudo-config-manager-android",
+  "version": "9.0.0",
+  "description": "Android library for cryptographic key management",
+  "type": "android-library",
+  "language": "kotlin",
+  "framework": "android",
+  "buildSystem": "gradle",
+  "minSdkVersion": 26,
+  "targetSdkVersion": 35,
+  "compileSdkVersion": 35,
+  "kotlinVersion": "2.1.0",
+  "gradleVersion": "8.12.0",
+  "namespace": "com.sudoplatform.sudoconfigmanager",
+  "group": "com.sudoplatform",
+  "mainModule": "sudoconfigmanager",
+  "testModule": "TestApp",
+  "sourceDirectories": [
+    "sudoconfigmanager/src/main/java",
+    "sudoconfigmanager/src/androidTest/java",
+    "sudoconfigmanager/src/test/java"
+  ],
+  "buildDirectories": [
+    "sudoconfigmanager/build",
+    "TestApp/build",
+    "build"
+  ],
+  "configurationFiles": [
+    "build.gradle",
+    "sudoconfigmanager/build.gradle",
+    "TestApp/build.gradle",
+    "gradle.properties",
+    "settings.gradle",
+    "local.properties",
+    "dependency-suppression.xml"
+  ],
+  "keyFeatures": [
+    "cryptographic-key-management",
+    "android-library",
+    "aws-integration",
+    "configuration-management"
+  ],
+  "dependencies": {
+    "aws": "2.75.2",
+    "kotlin": "2.1.0",
+    "dokka": "1.9.20"
+  },
+  "buildCommands": {
+    "format": "./gradlew formatKotlin",
+    "build": "./gradlew build",
+    "clean": "./gradlew clean",
+    "test": "./gradlew test",
+    "dependencyCheck": "./gradlew dependencyCheckAnalyze",
+    "refresh": "./gradlew clean build --refresh-dependencies",
+    "refreshDeps": "./gradlew --refresh-dependencies"
+  },
+  "publishingTargets": [
+    "maven-central",
+    "internal-repo"
+  ]
+}

@@ -216,20 +216,20 @@
 - artifact: com.amazonaws:aws-android-sdk-s3:+
   name: AWS SDK for Android - Amazon S3
   copyrightHolder: Amazon
-  license: Amazon Software License
-  licenseUrl: https://aws.amazon.com/asl/
+  license: The Apache Software License, Version 2.0
+  licenseUrl: http://www.apache.org/licenses/LICENSE-2.0.txt
   url: https://github.com/aws/aws-sdk-android
 - artifact: com.amazonaws:aws-android-sdk-kms:+
   name: AWS SDK for Android - AWS KMS
   copyrightHolder: Amazon
-  license: Amazon Software License
-  licenseUrl: https://aws.amazon.com/asl/
+  license: The Apache Software License, Version 2.0
+  licenseUrl: http://www.apache.org/licenses/LICENSE-2.0.txt
   url: https://github.com/aws/aws-sdk-android
 - artifact: com.amazonaws:aws-android-sdk-core:+
   name: AWS SDK for Android - Core Runtime
   copyrightHolder: Amazon
-  license: Amazon Software License
-  licenseUrl: https://aws.amazon.com/asl/
+  license: The Apache Software License, Version 2.0
+  licenseUrl: http://www.apache.org/licenses/LICENSE-2.0.txt
   url: https://github.com/aws/aws-sdk-android
 - artifact: androidx.resourceinspection:resourceinspection-annotation:+
   name: Android Resource Inspection - Annotations
@@ -285,4 +285,27 @@
   license: The Apache Software License, Version 2.0
   licenseUrl: http://www.apache.org/licenses/LICENSE-2.0.txt
   url: https://developer.android.com/jetpack/androidx/releases/lifecycle#2.6.2
-
+- artifact: androidx.collection:collection-jvm:+
+  name: collection-jvm
+  copyrightHolder: Google, Inc.
+  license: The Apache Software License, Version 2.0
+  licenseUrl: http://www.apache.org/licenses/LICENSE-2.0.txt
+  url: https://developer.android.com/jetpack/androidx/releases/collection#1.4.2
+- artifact: androidx.core:core-viewtree:+
+  name: core-viewtree
+  copyrightHolder: Google, Inc.
+  license: The Apache Software License, Version 2.0
+  licenseUrl: http://www.apache.org/licenses/LICENSE-2.0.txt
+  url: https://developer.android.com/jetpack/androidx/releases/core#1.0.0
+- artifact: org.jetbrains.kotlin:kotlin-stdlib-jdk8:+
+  name: kotlin-stdlib-jdk8
+  copyrightHolder: JetBrains, Inc.
+  license: The Apache License, Version 2.0
+  licenseUrl: http://www.apache.org/licenses/LICENSE-2.0.txt
+  url: https://kotlinlang.org/
+- artifact: org.jspecify:jspecify:+
+  name: jspecify
+  copyrightHolder: The jspecify authors
+  license: The Apache License, Version 2.0
+  licenseUrl: http://www.apache.org/licenses/LICENSE-2.0.txt
+  url: http://jspecify.org/
