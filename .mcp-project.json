@@ -1,6 +1,6 @@
 {
   "name": "sudo-config-manager-android",
-  "version": "9.0.0",
+  "version": "9.0.1",
   "description": "Android library for cryptographic key management",
   "type": "android-library",
   "language": "kotlin",
@@ -9,8 +9,8 @@
   "minSdkVersion": 26,
   "targetSdkVersion": 35,
   "compileSdkVersion": 35,
-  "kotlinVersion": "2.1.0",
-  "gradleVersion": "8.12.0",
+  "kotlinVersion": "2.1.21",
+  "gradleVersion": "8.14.9",
   "namespace": "com.sudoplatform.sudoconfigmanager",
   "group": "com.sudoplatform",
   "mainModule": "sudoconfigmanager",
@@ -41,9 +41,9 @@
     "configuration-management"
   ],
   "dependencies": {
-    "aws": "2.75.2",
-    "kotlin": "2.1.0",
-    "dokka": "1.9.20"
+    "aws": "2.81.0",
+    "kotlin": "2.1.21",
+    "dokka": "2.3.1"
   },
   "buildCommands": {
     "format": "./gradlew formatKotlin",

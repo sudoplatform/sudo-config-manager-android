@@ -1,118 +1,123 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <suppressions xmlns="https://jeremylong.github.io/DependencyCheck/dependency-suppression.1.3.xsd">
-   <suppress until="2025-12-30">
+   <suppress until="2027-06-30">
       <notes><![CDATA[
-   file name: kotlin-analysis-intellij-1.8.10.jar (shaded: com.google.guava:guava:31.0.1-jre)
-   ]]></notes>
-      <packageUrl regex="true">^pkg:maven/com\.google\.guava/guava@.*$</packageUrl>
-      <cve>CVE-2020-8908</cve>
-      <cve>CVE-2023-2976</cve>
-   </suppress>
-   <suppress until="2025-12-30">
-      <notes><![CDATA[
-   file name: jackson-databind-2.12.7.1.jar
-   ]]></notes>
-      <packageUrl regex="true">^pkg:maven/com\.fasterxml\.jackson\.core/jackson\-databind@.*$</packageUrl>
-      <cve>CVE-2023-35116</cve>
-   </suppress>
-   <suppress until="2025-12-30">
-      <notes><![CDATA[
-   file name: analysis-kotlin-descriptors-1.9.20.jar (shaded: org.apache.commons:commons-compress:1.21)
-   ]]></notes>
-      <packageUrl regex="true">^pkg:maven/org\.apache\.commons/commons\-compress@.*$</packageUrl>
-      <cve>CVE-2024-25710</cve>
-      <cve>CVE-2024-26308</cve>
-   </suppress>
-   <suppress until="2025-12-30">
-      <notes><![CDATA[
-   file name: analysis-kotlin-descriptors-1.9.20.jar (shaded: org.jetbrains.intellij.deps:log4j:1.2.17.2)
-   ]]></notes>
-      <packageUrl regex="true">^pkg:maven/org\.jetbrains\.intellij\.deps/log4j@.*$</packageUrl>
-      <cve>CVE-2020-9493</cve>
-      <cve>CVE-2022-23307</cve>
-      <cve>CVE-2023-26464</cve>
-   </suppress>
-   <suppress until="2025-12-30">
-      <notes><![CDATA[
-   file name: kotlin-analysis-intellij-1.8.10.jar (shaded: com.google.protobuf:protobuf-java:2.6.1)
+   file name: analysis-kotlin-symbols-2.3.1.jar (shaded: com.google.protobuf:protobuf-java:2.6.1)
+   Dokka and Android Gradle Plugin build tooling only; not on releaseRuntimeClasspath.
    ]]></notes>
       <packageUrl regex="true">^pkg:maven/com\.google\.protobuf/protobuf\-.*@.*$</packageUrl>
       <cve>CVE-2022-3171</cve>
-      <cve>CVE-2022-3510</cve>
-      <cve>CVE-2022-3509</cve>
       <cve>CVE-2021-22569</cve>
+      <cve>CVE-2024-7254</cve>
    </suppress>
-   <suppress until="2025-12-30">
+   <suppress until="2027-06-30">
       <notes><![CDATA[
-   file name: core-0.0.9-alpha02.jar (shaded: io.netty:netty-codec-http2:4.1.72.Final)
+   file name: core-0.0.9-alpha03.jar and netty-*-4.1.x.Final.jar
+   Transitive test-platform dependencies not used at runtime.
+   Only pulled in by the Android Gradle Plugin's _internal-unified-test-platform-* configurations; not on releaseRuntimeClasspath.
    ]]></notes>
       <packageUrl regex="true">^pkg:maven/io\.netty/netty.*@.*$</packageUrl>
-      <cve>CVE-2022-41881</cve>
-      <cve>CVE-2022-41915</cve>
       <cve>CVE-2023-44487</cve>
       <cve>CVE-2023-34462</cve>
-      <cve>CVE-2022-24823</cve>
       <cve>CVE-2024-29025</cve>
       <cve>CVE-2024-47535</cve>
       <cve>CVE-2025-24970</cve>
+      <cve>CVE-2025-25193</cve>
+      <cve>CVE-2025-55163</cve>
+      <cve>CVE-2025-58056</cve>
+      <cve>CVE-2025-58057</cve>
+      <cve>CVE-2025-67735</cve>
+      <cve>CVE-2026-33870</cve>
+      <cve>CVE-2026-33871</cve>
+      <cve>CVE-2026-41417</cve>
+      <cve>CVE-2026-42578</cve>
+      <cve>CVE-2026-42579</cve>
+      <cve>CVE-2026-42580</cve>
+      <cve>CVE-2026-42581</cve>
+      <cve>CVE-2026-42583</cve>
+      <cve>CVE-2026-42584</cve>
+      <cve>CVE-2026-42585</cve>
+      <cve>CVE-2026-42586</cve>
+      <cve>CVE-2026-42587</cve>
+      <cve>CVE-2026-44248</cve>
+      <cve>CVE-2026-44249</cve>
+      <cve>CVE-2026-44250</cve>
+      <cve>CVE-2026-44890</cve>
+      <cve>CVE-2026-44891</cve>
+      <cve>CVE-2026-44893</cve>
+      <cve>CVE-2026-45416</cve>
+      <cve>CVE-2026-45536</cve>
+      <cve>CVE-2026-45673</cve>
+      <cve>CVE-2026-45674</cve>
+      <cve>CVE-2026-46340</cve>
+      <cve>CVE-2026-47244</cve>
+      <cve>CVE-2026-47691</cve>
+      <cve>CVE-2026-48006</cve>
+      <cve>CVE-2026-48043</cve>
+      <cve>CVE-2026-48059</cve>
+      <cve>CVE-2026-50010</cve>
+      <cve>CVE-2026-50011</cve>
+      <cve>CVE-2026-50020</cve>
+      <cve>CVE-2026-50560</cve>
+      <cve>CVE-2026-55831</cve>
+      <cve>CVE-2026-55833</cve>
+      <cve>CVE-2026-55851</cve>
+      <cve>CVE-2026-56745</cve>
+      <cve>CVE-2026-56746</cve>
+      <cve>CVE-2026-56817</cve>
+      <cve>CVE-2026-56818</cve>
+      <cve>CVE-2026-56819</cve>
+      <cve>CVE-2026-56820</cve>
+      <cve>CVE-2026-56821</cve>
+      <cve>CVE-2026-56822</cve>
+      <cve>CVE-2026-59898</cve>
+      <cve>CVE-2026-59899</cve>
+      <cve>CVE-2026-59900</cve>
+      <cve>CVE-2026-59901</cve>
+      <cve>CVE-2026-59902</cve>
+      <cve>CVE-2026-59903</cve>
+      <cve>CVE-2026-59919</cve>
+      <cve>CVE-2026-59920</cve>
+      <cve>CVE-2026-59921</cve>
+      <cve>CVE-2026-62380</cve>
+      <cve>CVE-2026-73507</cve>
+      <cve>CVE-2026-73508</cve>
+      <cve>CVE-2026-75595</cve>
+      <cve>CVE-2026-75596</cve>
    </suppress>
-   <suppress until="2025-12-30">
+   <suppress until="2027-06-30">
       <notes><![CDATA[
-   file name: grpc-api-1.57.0.jar
+   file name: grpc-*-1.57.2.jar
+   Transitive test-platform dependencies of the Android Gradle Plugin; not on releaseRuntimeClasspath.
    ]]></notes>
       <packageUrl regex="true">^pkg:maven/io\.grpc/grpc.*@.*$</packageUrl>
       <cve>CVE-2023-44487</cve>
    </suppress>
-   <suppress until="2025-12-30">
+   <suppress until="2027-06-30">
       <notes><![CDATA[
-   file name: woodstox-core-6.2.4.jar
+   file name: kotlin-stdlib*.jar, kotlin-reflect-*.jar
+   CVE-2020-29582 concerns the deprecated createTempDir/createTempFile functions, which this library does not use.
    ]]></notes>
-      <packageUrl regex="true">^pkg:maven/com\.fasterxml\.woodstox/woodstox\-core@.*$</packageUrl>
-      <cve>CVE-2022-40152</cve>
+      <packageUrl regex="true">^pkg:maven/org\.jetbrains\.kotlin/kotlin\-(stdlib.*|reflect)@.*$</packageUrl>
+      <cve>CVE-2020-29582</cve>
    </suppress>
-   <suppress until="2025-12-30">
+   <suppress until="2027-06-30">
       <notes><![CDATA[
-   file name: com.google.protobuf:protobuf-java:3.22.0
+   file name: kotlin-stdlib-2.1.21.jar, kotlin-compiler-embeddable-2.1.21.jar, and other kotlin components
+   CVE-2026-53914 is unsafe deserialization in the Kotlin compiler's build cache metadata (fixed in Kotlin 2.4.20).
+   It affects build tooling, not the kotlin-stdlib runtime shipped with this library. Kotlin is kept on 2.1.x to stay
+   aligned with the other Sudo Platform SDKs and their consumers.
    ]]></notes>
-      <packageUrl regex="true">^pkg:maven/com\.google\.protobuf/protobuf\-java@.*$</packageUrl>
-      <cve>CVE-2024-7254</cve>
+      <packageUrl regex="true">^pkg:maven/org\.jetbrains\.kotlin/kotlin\-.*@.*$</packageUrl>
+      <cve>CVE-2026-53914</cve>
    </suppress>
-   <suppress until="2025-12-30">
+   <suppress until="2027-06-30">
       <notes><![CDATA[
-   file name: commons-io-2.13.0.jar
+   file name: analysis-kotlin-symbols-2.3.1.jar, analysis-markdown-2.3.1.jar, dokka-base-2.3.1.jar, dokka-core-2.3.1.jar,
+   templating-plugin-2.3.1.jar
+   CVE-2026-53914 affects shaded Kotlin components within Dokka, which is used only to generate documentation.
    ]]></notes>
-      <cve>CVE-2024-47554</cve>
-   </suppress>
-   <suppress until="2025-12-30">
-      <notes><![CDATA[
-   file name: jackson-core-2.12.7.jar
-   ]]></notes>
-      <packageUrl regex="true">^pkg:maven/com\.fasterxml\.jackson\.core/jackson\-core@.*$</packageUrl>
-      <cve>CVE-2025-49128</cve>
-      <cve>CVE-2025-52999</cve>
-   </suppress>
-   <suppress until="2025-12-30">
-      <notes>CVE-2024-7246 affects gRPC server implementations, not relevant to Android client-side usage</notes>
-      <packageUrl regex="true">^pkg:maven/io\.grpc/grpc-.*@.*$</packageUrl>
-      <cve>CVE-2024-7246</cve>
-   </suppress>
-   <suppress until="2025-12-30">
-      <packageUrl regex="true">^pkg:maven/com\.google\.code\.gson/gson@.*$</packageUrl>
-      <cve>CVE-2025-53864</cve>
-   </suppress>
-   <suppress until="2025-12-30">
-      <packageUrl regex="true">^pkg:maven/io\.netty/netty-.*@.*$</packageUrl>
-      <cve>CVE-2025-25193</cve>
-   </suppress>
-   <suppress until="2025-12-30">
-      <notes>CVE-2019-10782 affects ktlint which is a development-time tool, not included in runtime</notes>
-      <packageUrl regex="true">^pkg:maven/com\.pinterest\.ktlint/ktlint-.*@.*$</packageUrl>
-      <cve>CVE-2019-10782</cve>
-   </suppress>
-
-   <suppress until="2025-12-30">
-      <notes>CVE-2019-9658 affects ktlint which is a development-time tool, not included in runtime</notes>
-      <packageUrl regex="true">^pkg:maven/com\.pinterest\.ktlint/ktlint-.*@.*$</packageUrl>
-      <cve>CVE-2019-9658</cve>
+      <packageUrl regex="true">^pkg:maven/org\.jetbrains\.dokka/.*@.*$</packageUrl>
+      <cve>CVE-2026-53914</cve>
    </suppress>
 </suppressions>

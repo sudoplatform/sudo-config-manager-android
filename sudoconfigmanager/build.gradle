@@ -13,7 +13,7 @@ android {
         minSdkVersion 26
         targetSdkVersion 35
         versionCode 1
-        versionName "9.0.0"
+        versionName "9.1.0"
 
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
         consumerProguardFiles 'consumer-rules.pro'
@@ -68,9 +68,9 @@ dependencies {
     implementation 'com.sudoplatform:sudologging:6.0.0'
 
     testImplementation 'junit:junit:4.13.2'
-    testImplementation 'org.mockito:mockito-core:5.18.0'
-    testImplementation 'org.mockito.kotlin:mockito-kotlin:6.0.0'
-    testImplementation 'org.json:json:20250517'
+    testImplementation 'org.mockito:mockito-core:5.25.0'
+    testImplementation 'org.mockito.kotlin:mockito-kotlin:6.4.0'
+    testImplementation 'org.json:json:20261213'
     androidTestImplementation 'androidx.test.ext:junit-ktx:1.3.0'
     androidTestImplementation 'androidx.test:runner:1.7.0'
 }
@@ -160,14 +160,14 @@ kotlinter {
     reporters = ['checkstyle', 'plain']
 }
 
-dokkaHtml {
-    outputDirectory.set(project.file("$buildDir/javadoc"))
+dokka {
+    dokkaPublications.html {
+        outputDirectory.set(layout.buildDirectory.dir("javadoc"))
+    }
 
-    dokkaSourceSets {
-        configureEach {
-            jdkVersion.set(8)
-            skipEmptyPackages.set(true)
-        }
+    dokkaSourceSets.configureEach {
+        jdkVersion.set(8)
+        skipEmptyPackages.set(true)
     }
 }
 
